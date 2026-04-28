@@ -46,31 +46,31 @@ ENV/
 # 🤖 ML & DATA (Processing Results)
 # Ignore massive datasets but keep scripts
 *.csv
-massive_training_data.json
-training_data.json
-processed_*.json
-results.json
-*.joblib
+# massive_training_data.json
+# training_data.json
+# processed_*.json
+# results.json
+# *.joblib
 # Keep meta but ignore heavy model binaries if needed:
 # !ml/models/*.json
 
 # 🐚 OPERATING SYSTEM
-.DS_Store
-Thumbs.db
-*.swp
-*.bak
-*.tmp
+# .DS_Store
+# Thumbs.db
+# *.swp
+# *.bak
+# *.tmp
 
-# 🧪 TESTING
-api_test_report.json
-.pytest_cache/
-coverage/
-*.cover
-.hypothesis/
+# # 🧪 TESTING
+# api_test_report.json
+# .pytest_cache/
+# coverage/
+# *.cover
+# .hypothesis/
 
-# 📁 IDE SPECIFIC
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
-.cursor/
+# # 📁 IDE SPECIFIC
+# .vscode/
+# .idea/
+# *.sublime-project
+# *.sublime-workspace
+# .cursor/

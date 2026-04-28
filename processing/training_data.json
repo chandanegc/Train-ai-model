@@ -1,0 +1,4538 @@
+[
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20898792386555,
+        28.613926522662094
+      ]
+    },
+    "accuracy": 6.332006484430296,
+    "speed": 0.031023986675183468,
+    "gps_TimeStamp": 1714330800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908614933495,
+        28.61398029301974
+      ]
+    },
+    "accuracy": 10.419510857284152,
+    "speed": 0.01692473041730974,
+    "gps_TimeStamp": 1714331400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20905486548327,
+        28.613974075856184
+      ]
+    },
+    "accuracy": 9.341054278632484,
+    "speed": 0.3944939326558371,
+    "gps_TimeStamp": 1714332000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20903770066357,
+        28.61386606258866
+      ]
+    },
+    "accuracy": 14.919244459691864,
+    "speed": 0.2257989081513107,
+    "gps_TimeStamp": 1714332600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20891458365122,
+        28.61389607292951
+      ]
+    },
+    "accuracy": 12.122497923985698,
+    "speed": 0.08815280023929983,
+    "gps_TimeStamp": 1714333200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901041489913,
+        28.61394606508418
+      ]
+    },
+    "accuracy": 13.80569636738818,
+    "speed": 0.07543578159846709,
+    "gps_TimeStamp": 1714333800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20906447006973,
+        28.61395831644731
+      ]
+    },
+    "accuracy": 11.07810274118134,
+    "speed": 0.4558037932558525,
+    "gps_TimeStamp": 1714334400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089763288102,
+        28.61384242741465
+      ]
+    },
+    "accuracy": 13.772502206021747,
+    "speed": 0.015476203919820797,
+    "gps_TimeStamp": 1714335000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20897648083114,
+        28.613879506996383
+      ]
+    },
+    "accuracy": 14.118489958321831,
+    "speed": 0.1956499497194561,
+    "gps_TimeStamp": 1714335600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20890863324263,
+        28.6139221195862
+      ]
+    },
+    "accuracy": 9.910085630967211,
+    "speed": 0.10364921534076871,
+    "gps_TimeStamp": 1714336200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20899715486878,
+        28.613830102486475
+      ]
+    },
+    "accuracy": 13.366697827074226,
+    "speed": 0.4525203328250079,
+    "gps_TimeStamp": 1714336800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20903794124223,
+        28.613863405670216
+      ]
+    },
+    "accuracy": 11.522831463742635,
+    "speed": 0.40287206035909795,
+    "gps_TimeStamp": 1714337400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20891277278713,
+        28.613957493868117
+      ]
+    },
+    "accuracy": 14.846573725658779,
+    "speed": 0.408989016349788,
+    "gps_TimeStamp": 1714338000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20902627526466,
+        28.613845254355596
+      ]
+    },
+    "accuracy": 10.149792730921884,
+    "speed": 0.19360916916078313,
+    "gps_TimeStamp": 1714338600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894062974881,
+        28.61383208102017
+      ]
+    },
+    "accuracy": 5.013414980583195,
+    "speed": 0.139288318440153,
+    "gps_TimeStamp": 1714339200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20903805945773,
+        28.613936350922422
+      ]
+    },
+    "accuracy": 12.50988990733487,
+    "speed": 0.3870552348214936,
+    "gps_TimeStamp": 1714339800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20906850825455,
+        28.613876276692825
+      ]
+    },
+    "accuracy": 8.689483177248936,
+    "speed": 0.32560019815660585,
+    "gps_TimeStamp": 1714340400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908170725467,
+        28.613862725828312
+      ]
+    },
+    "accuracy": 5.4100497780964325,
+    "speed": 0.18896555213590305,
+    "gps_TimeStamp": 1714341000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20903581636216,
+        28.613950722373815
+      ]
+    },
+    "accuracy": 12.790926315620515,
+    "speed": 0.21454661566963323,
+    "gps_TimeStamp": 1714341600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20891139109004,
+        28.613866811378184
+      ]
+    },
+    "accuracy": 8.570848635938091,
+    "speed": 0.3574685567842701,
+    "gps_TimeStamp": 1714342200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20907265945739,
+        28.613915404131657
+      ]
+    },
+    "accuracy": 6.862374183744552,
+    "speed": 0.22380514236600751,
+    "gps_TimeStamp": 1714342800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892771265606,
+        28.613811067120107
+      ]
+    },
+    "accuracy": 5.925911187888133,
+    "speed": 0.2924730107175415,
+    "gps_TimeStamp": 1714343400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893758281623,
+        28.613984502772848
+      ]
+    },
+    "accuracy": 11.710044468216724,
+    "speed": 0.382195544030036,
+    "gps_TimeStamp": 1714344000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892084129237,
+        28.613839202161564
+      ]
+    },
+    "accuracy": 14.755791294318007,
+    "speed": 0.13862594536413486,
+    "gps_TimeStamp": 1714344600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893304412616,
+        28.61386038765452
+      ]
+    },
+    "accuracy": 8.191299007360758,
+    "speed": 0.005637799619840511,
+    "gps_TimeStamp": 1714345200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908972231494,
+        28.613879212432188
+      ]
+    },
+    "accuracy": 5.49398362927909,
+    "speed": 0.00022725240013032888,
+    "gps_TimeStamp": 1714345800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901796972973,
+        28.613886298666415
+      ]
+    },
+    "accuracy": 8.640758529849917,
+    "speed": 0.1940364715404979,
+    "gps_TimeStamp": 1714346400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20899491573672,
+        28.61384191479126
+      ]
+    },
+    "accuracy": 14.294301196742165,
+    "speed": 0.44454606818987463,
+    "gps_TimeStamp": 1714347000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20891769499957,
+        28.613972617753863
+      ]
+    },
+    "accuracy": 10.035585419998778,
+    "speed": 0.4685786677412099,
+    "gps_TimeStamp": 1714347600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20900090532432,
+        28.613990252860333
+      ]
+    },
+    "accuracy": 11.973838447156524,
+    "speed": 0.13291672741429172,
+    "gps_TimeStamp": 1714348200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908750543359,
+        28.613866857665133
+      ]
+    },
+    "accuracy": 5.555703392673145,
+    "speed": 0.33909828455652186,
+    "gps_TimeStamp": 1714348800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20898092415494,
+        28.61389067337454
+      ]
+    },
+    "accuracy": 8.02973357325933,
+    "speed": 0.13834240312030166,
+    "gps_TimeStamp": 1714349400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20900543299683,
+        28.61389231411096
+      ]
+    },
+    "accuracy": 12.307920316716626,
+    "speed": 0.027156478986668786,
+    "gps_TimeStamp": 1714350000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20902493940162,
+        28.613807231202983
+      ]
+    },
+    "accuracy": 10.64542079190835,
+    "speed": 0.17824049462511382,
+    "gps_TimeStamp": 1714350600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893891314975,
+        28.613815297827745
+      ]
+    },
+    "accuracy": 5.502984914414676,
+    "speed": 0.2481811385611572,
+    "gps_TimeStamp": 1714351200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089589365081,
+        28.61380301335408
+      ]
+    },
+    "accuracy": 5.599727831181407,
+    "speed": 0.18564723767081948,
+    "gps_TimeStamp": 1714351800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901794169977,
+        28.6138868469756
+      ]
+    },
+    "accuracy": 13.57132961381623,
+    "speed": 0.23334922875829617,
+    "gps_TimeStamp": 1714352400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20904700477422,
+        28.613838376009117
+      ]
+    },
+    "accuracy": 9.567575741242003,
+    "speed": 0.4738875734986834,
+    "gps_TimeStamp": 1714353000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892817278353,
+        28.61397128602081
+      ]
+    },
+    "accuracy": 10.550586830032845,
+    "speed": 0.4736223014559614,
+    "gps_TimeStamp": 1714353600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20907193779416,
+        28.613813126074184
+      ]
+    },
+    "accuracy": 10.65742948014388,
+    "speed": 0.15689730256199474,
+    "gps_TimeStamp": 1714354200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20896476840029,
+        28.613997798155268
+      ]
+    },
+    "accuracy": 6.4603600207870375,
+    "speed": 0.1991400632166226,
+    "gps_TimeStamp": 1714354800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20904155705128,
+        28.613882152222324
+      ]
+    },
+    "accuracy": 14.585507509588298,
+    "speed": 0.0016244532140313739,
+    "gps_TimeStamp": 1714355400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892994641028,
+        28.613856944773243
+      ]
+    },
+    "accuracy": 5.727253465094389,
+    "speed": 0.2526341106214928,
+    "gps_TimeStamp": 1714356000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894672548097,
+        28.613949103836358
+      ]
+    },
+    "accuracy": 6.723357398390391,
+    "speed": 0.44412679023275975,
+    "gps_TimeStamp": 1714356600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20891678981772,
+        28.61399875683238
+      ]
+    },
+    "accuracy": 9.338302600043438,
+    "speed": 0.15463079913487776,
+    "gps_TimeStamp": 1714357200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20895043266704,
+        28.613926880303868
+      ]
+    },
+    "accuracy": 14.769361359836138,
+    "speed": 0.0387098649308093,
+    "gps_TimeStamp": 1714357800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20902430261302,
+        28.613999041399197
+      ]
+    },
+    "accuracy": 11.716471153274691,
+    "speed": 0.29147757324783397,
+    "gps_TimeStamp": 1714358400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20890667556779,
+        28.61385587906974
+      ]
+    },
+    "accuracy": 10.64405532721014,
+    "speed": 0.26969975044309313,
+    "gps_TimeStamp": 1714359000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.209,
+        28.6139
+      ]
+    },
+    "accuracy": 10.371729495770659,
+    "speed": 46.87163883596445,
+    "gps_TimeStamp": 1714359600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.23933333333333,
+        28.600833333333334
+      ]
+    },
+    "accuracy": 15.59909448553686,
+    "speed": 35.86044259676798,
+    "gps_TimeStamp": 1714360200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.26966666666667,
+        28.587766666666667
+      ]
+    },
+    "accuracy": 18.414577128902327,
+    "speed": 58.055217454569274,
+    "gps_TimeStamp": 1714360800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.30000000000001,
+        28.5747
+      ]
+    },
+    "accuracy": 26.47949316001975,
+    "speed": 34.7162217810751,
+    "gps_TimeStamp": 1714361400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.33033333333334,
+        28.561633333333333
+      ]
+    },
+    "accuracy": 21.659449154827705,
+    "speed": 31.20977928630911,
+    "gps_TimeStamp": 1714362000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.36066666666667,
+        28.548566666666666
+      ]
+    },
+    "accuracy": 22.150841056348725,
+    "speed": 37.82756985003369,
+    "gps_TimeStamp": 1714362600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092777263232,
+        28.535452486371227
+      ]
+    },
+    "accuracy": 9.334560146568467,
+    "speed": 0.10941711370677915,
+    "gps_TimeStamp": 1714363200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39090193158152,
+        28.53554698363928
+      ]
+    },
+    "accuracy": 10.412423611773498,
+    "speed": 0.17528305881009315,
+    "gps_TimeStamp": 1714363800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39096182137239,
+        28.53546257523311
+      ]
+    },
+    "accuracy": 7.847607380826548,
+    "speed": 0.25806994728560834,
+    "gps_TimeStamp": 1714364400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39096203453205,
+        28.535556167540502
+      ]
+    },
+    "accuracy": 5.646908355197074,
+    "speed": 0.22117467239923136,
+    "gps_TimeStamp": 1714365000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39108952779725,
+        28.535474437299445
+      ]
+    },
+    "accuracy": 9.557062147834355,
+    "speed": 0.16462571191452252,
+    "gps_TimeStamp": 1714365600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39097247017904,
+        28.53550936691023
+      ]
+    },
+    "accuracy": 10.971192981057966,
+    "speed": 0.2609741826781989,
+    "gps_TimeStamp": 1714366200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3910045414576,
+        28.53551745857691
+      ]
+    },
+    "accuracy": 7.289272160662107,
+    "speed": 0.22427649745443565,
+    "gps_TimeStamp": 1714366800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909523557894,
+        28.53540354841214
+      ]
+    },
+    "accuracy": 9.097686873360086,
+    "speed": 0.29759834625330783,
+    "gps_TimeStamp": 1714367400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39097901312822,
+        28.53544332504162
+      ]
+    },
+    "accuracy": 7.513682073793373,
+    "speed": 0.2226537030883514,
+    "gps_TimeStamp": 1714368000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101407947808,
+        28.535509171365334
+      ]
+    },
+    "accuracy": 7.6597936460709395,
+    "speed": 0.19255238304449357,
+    "gps_TimeStamp": 1714368600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909916396629,
+        28.53546990934387
+      ]
+    },
+    "accuracy": 10.919648753942287,
+    "speed": 0.22645579452340056,
+    "gps_TimeStamp": 1714369200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39100597971974,
+        28.53549241909126
+      ]
+    },
+    "accuracy": 5.250914819821125,
+    "speed": 0.24189531274053902,
+    "gps_TimeStamp": 1714369800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39104773991134,
+        28.535559629948853
+      ]
+    },
+    "accuracy": 5.328650112394153,
+    "speed": 0.07455482567509243,
+    "gps_TimeStamp": 1714370400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39108284347672,
+        28.535442302880636
+      ]
+    },
+    "accuracy": 9.586206996447306,
+    "speed": 0.1268206449326813,
+    "gps_TimeStamp": 1714371000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094950178516,
+        28.53540809652943
+      ]
+    },
+    "accuracy": 5.480391311507463,
+    "speed": 0.006629846390263072,
+    "gps_TimeStamp": 1714371600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39091514971729,
+        28.535426137477334
+      ]
+    },
+    "accuracy": 10.544748142601147,
+    "speed": 0.06958443881753136,
+    "gps_TimeStamp": 1714372200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39098374127992,
+        28.535561690266807
+      ]
+    },
+    "accuracy": 5.555846387458393,
+    "speed": 0.15445466796223636,
+    "gps_TimeStamp": 1714372800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39090596623473,
+        28.535434305736846
+      ]
+    },
+    "accuracy": 8.803686117074722,
+    "speed": 0.15226329573777955,
+    "gps_TimeStamp": 1714373400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39091775883176,
+        28.5355188550544
+      ]
+    },
+    "accuracy": 10.830832743311127,
+    "speed": 0.18721210743315533,
+    "gps_TimeStamp": 1714374000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39100739349531,
+        28.535562250558762
+      ]
+    },
+    "accuracy": 8.872218827805732,
+    "speed": 0.19748898172957866,
+    "gps_TimeStamp": 1714374600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39107980644818,
+        28.535427688578345
+      ]
+    },
+    "accuracy": 11.261884035808809,
+    "speed": 0.039008514021792985,
+    "gps_TimeStamp": 1714375200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39108925115107,
+        28.535578748642664
+      ]
+    },
+    "accuracy": 10.126883581879424,
+    "speed": 0.27561236821483176,
+    "gps_TimeStamp": 1714375800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39107094822458,
+        28.535410957201123
+      ]
+    },
+    "accuracy": 5.316597233553565,
+    "speed": 0.13086275661637467,
+    "gps_TimeStamp": 1714376400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39095172000627,
+        28.53544880330001
+      ]
+    },
+    "accuracy": 7.876275929888042,
+    "speed": 0.07536813370500181,
+    "gps_TimeStamp": 1714377000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109238728035,
+        28.53557352715462
+      ]
+    },
+    "accuracy": 10.654934079956215,
+    "speed": 0.009677433445122207,
+    "gps_TimeStamp": 1714377600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39093267105403,
+        28.53552436098034
+      ]
+    },
+    "accuracy": 7.327030575952853,
+    "speed": 0.20875949577638658,
+    "gps_TimeStamp": 1714378200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102430573087,
+        28.535510340757764
+      ]
+    },
+    "accuracy": 6.456260391125032,
+    "speed": 0.27073804626631937,
+    "gps_TimeStamp": 1714378800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102074727224,
+        28.53546437917879
+      ]
+    },
+    "accuracy": 5.231644672747139,
+    "speed": 0.0331276134698289,
+    "gps_TimeStamp": 1714379400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092121289532,
+        28.53558561288327
+      ]
+    },
+    "accuracy": 7.354199194468606,
+    "speed": 0.2526416634288209,
+    "gps_TimeStamp": 1714380000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109998353678,
+        28.5354916336337
+      ]
+    },
+    "accuracy": 6.102401405437471,
+    "speed": 0.0026858854096849403,
+    "gps_TimeStamp": 1714380600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102287994073,
+        28.53558554598499
+      ]
+    },
+    "accuracy": 10.923553719322294,
+    "speed": 0.10381373029173016,
+    "gps_TimeStamp": 1714381200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39093192220142,
+        28.53546792214873
+      ]
+    },
+    "accuracy": 11.12404017945057,
+    "speed": 0.14843597135323353,
+    "gps_TimeStamp": 1714381800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102481016926,
+        28.53550551297509
+      ]
+    },
+    "accuracy": 10.585876939446523,
+    "speed": 0.24697777369178125,
+    "gps_TimeStamp": 1714382400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39098232949674,
+        28.535573107967277
+      ]
+    },
+    "accuracy": 9.510947862155323,
+    "speed": 0.006290503062035901,
+    "gps_TimeStamp": 1714383000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094968119223,
+        28.53548078613702
+      ]
+    },
+    "accuracy": 7.53214064213496,
+    "speed": 0.05293485711314931,
+    "gps_TimeStamp": 1714383600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092104611646,
+        28.53543606083086
+      ]
+    },
+    "accuracy": 10.904138071742487,
+    "speed": 0.18902497901055573,
+    "gps_TimeStamp": 1714384200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909649352816,
+        28.535408687038824
+      ]
+    },
+    "accuracy": 6.816621723345801,
+    "speed": 0.14327669164843418,
+    "gps_TimeStamp": 1714384800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39091017577643,
+        28.535442789915084
+      ]
+    },
+    "accuracy": 6.173395440950269,
+    "speed": 0.040904241680081596,
+    "gps_TimeStamp": 1714385400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3910502474106,
+        28.53548613420229
+      ]
+    },
+    "accuracy": 9.948631064242392,
+    "speed": 0.15921698773662243,
+    "gps_TimeStamp": 1714386000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094355382139,
+        28.535486225005585
+      ]
+    },
+    "accuracy": 8.763709543273574,
+    "speed": 0.12125308258674203,
+    "gps_TimeStamp": 1714386600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39091313235107,
+        28.53544554660005
+      ]
+    },
+    "accuracy": 5.642933576014287,
+    "speed": 0.2959342444810682,
+    "gps_TimeStamp": 1714387200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092207279215,
+        28.53543150718295
+      ]
+    },
+    "accuracy": 5.975268411980719,
+    "speed": 0.13981964614465886,
+    "gps_TimeStamp": 1714387800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909713404273,
+        28.535507876692712
+      ]
+    },
+    "accuracy": 8.477352697419155,
+    "speed": 0.18658654583428044,
+    "gps_TimeStamp": 1714388400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39096440734163,
+        28.535517123126656
+      ]
+    },
+    "accuracy": 5.576250266609694,
+    "speed": 0.24305462494200403,
+    "gps_TimeStamp": 1714389000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39099686261692,
+        28.535583541994267
+      ]
+    },
+    "accuracy": 8.746064448423077,
+    "speed": 0.1879990123921415,
+    "gps_TimeStamp": 1714389600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109452300718,
+        28.535435043551303
+      ]
+    },
+    "accuracy": 10.903810499448618,
+    "speed": 0.049255746685457534,
+    "gps_TimeStamp": 1714390200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39100730003793,
+        28.535581377424542
+      ]
+    },
+    "accuracy": 10.90770217929326,
+    "speed": 0.21143751408800351,
+    "gps_TimeStamp": 1714390800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39095526622653,
+        28.53545457256568
+      ]
+    },
+    "accuracy": 9.036756298932556,
+    "speed": 0.0334212257573149,
+    "gps_TimeStamp": 1714391400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3910258094476,
+        28.535526640435023
+      ]
+    },
+    "accuracy": 10.523800765082036,
+    "speed": 0.21734806094697132,
+    "gps_TimeStamp": 1714392000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106208626275,
+        28.535587767306065
+      ]
+    },
+    "accuracy": 10.513442156577224,
+    "speed": 0.159736429833252,
+    "gps_TimeStamp": 1714392600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909176649362,
+        28.535593566673036
+      ]
+    },
+    "accuracy": 6.368973035798542,
+    "speed": 0.027309164713142976,
+    "gps_TimeStamp": 1714393200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109093726934,
+        28.535563155102835
+      ]
+    },
+    "accuracy": 6.268840880657141,
+    "speed": 0.234731053797032,
+    "gps_TimeStamp": 1714393800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3910175961173,
+        28.535565952213307
+      ]
+    },
+    "accuracy": 6.4920669697420905,
+    "speed": 0.2793303807724253,
+    "gps_TimeStamp": 1714394400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109973640936,
+        28.535592885724878
+      ]
+    },
+    "accuracy": 10.962592969253622,
+    "speed": 0.22630935652130968,
+    "gps_TimeStamp": 1714395000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20902988913359,
+        28.613900241189697
+      ]
+    },
+    "accuracy": 6.486114111055193,
+    "speed": 0.16942904556302862,
+    "gps_TimeStamp": 1714417200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20899722817205,
+        28.613973708854974
+      ]
+    },
+    "accuracy": 13.051823294243887,
+    "speed": 0.06948732855864054,
+    "gps_TimeStamp": 1714417800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20898586317394,
+        28.61383791866821
+      ]
+    },
+    "accuracy": 5.041429330568069,
+    "speed": 0.11037366388148945,
+    "gps_TimeStamp": 1714418400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089023986863,
+        28.613867921301225
+      ]
+    },
+    "accuracy": 13.766899488710912,
+    "speed": 0.1548356146266176,
+    "gps_TimeStamp": 1714419000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894781304854,
+        28.61382174468851
+      ]
+    },
+    "accuracy": 10.231567295252566,
+    "speed": 0.10132620855844027,
+    "gps_TimeStamp": 1714419600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892476889033,
+        28.613872999277433
+      ]
+    },
+    "accuracy": 7.090245630763946,
+    "speed": 0.2657875309937312,
+    "gps_TimeStamp": 1714420200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894780506113,
+        28.61397276459076
+      ]
+    },
+    "accuracy": 12.250556192706703,
+    "speed": 0.11195024749159,
+    "gps_TimeStamp": 1714420800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20891023934999,
+        28.613881192925348
+      ]
+    },
+    "accuracy": 10.33031460125385,
+    "speed": 0.19342579342270388,
+    "gps_TimeStamp": 1714421400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893327849343,
+        28.613936506446084
+      ]
+    },
+    "accuracy": 10.963072370107872,
+    "speed": 0.40752652164459086,
+    "gps_TimeStamp": 1714422000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089098095649,
+        28.61394886398566
+      ]
+    },
+    "accuracy": 5.445288263400662,
+    "speed": 0.4165350660334278,
+    "gps_TimeStamp": 1714422600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894424310687,
+        28.613807272358503
+      ]
+    },
+    "accuracy": 10.603647121646215,
+    "speed": 0.28306129591213935,
+    "gps_TimeStamp": 1714423200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20907018841267,
+        28.61389830342859
+      ]
+    },
+    "accuracy": 13.125788676013977,
+    "speed": 0.194960707411161,
+    "gps_TimeStamp": 1714423800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901600498048,
+        28.613918274952283
+      ]
+    },
+    "accuracy": 10.553209631815736,
+    "speed": 0.43162985954329003,
+    "gps_TimeStamp": 1714424400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089589505203,
+        28.613849065224922
+      ]
+    },
+    "accuracy": 5.5361366931152265,
+    "speed": 0.14729846329124985,
+    "gps_TimeStamp": 1714425000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901850293454,
+        28.613811080944163
+      ]
+    },
+    "accuracy": 11.878539213573335,
+    "speed": 0.3872219810883499,
+    "gps_TimeStamp": 1714425600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893974566273,
+        28.613997125029822
+      ]
+    },
+    "accuracy": 12.477729792142522,
+    "speed": 0.12897831423693606,
+    "gps_TimeStamp": 1714426200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893066008702,
+        28.61381150454267
+      ]
+    },
+    "accuracy": 6.037713512102245,
+    "speed": 0.0009017102578235958,
+    "gps_TimeStamp": 1714426800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901927597941,
+        28.613940478160597
+      ]
+    },
+    "accuracy": 10.000259462405662,
+    "speed": 0.29967563060649915,
+    "gps_TimeStamp": 1714427400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089111993569,
+        28.61382948064779
+      ]
+    },
+    "accuracy": 8.898000863455742,
+    "speed": 0.0683663414271613,
+    "gps_TimeStamp": 1714428000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908307269252,
+        28.6139724455278
+      ]
+    },
+    "accuracy": 12.239557854687714,
+    "speed": 0.3973285437779817,
+    "gps_TimeStamp": 1714428600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20906849160667,
+        28.613880506486726
+      ]
+    },
+    "accuracy": 10.164562057656898,
+    "speed": 0.21175098147031884,
+    "gps_TimeStamp": 1714429200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20906952342365,
+        28.613994660208025
+      ]
+    },
+    "accuracy": 10.321969429481737,
+    "speed": 0.2631357080335289,
+    "gps_TimeStamp": 1714429800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20891252570064,
+        28.613960393251272
+      ]
+    },
+    "accuracy": 12.623546138615797,
+    "speed": 0.3407437402643207,
+    "gps_TimeStamp": 1714430400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20902295056452,
+        28.61391383567163
+      ]
+    },
+    "accuracy": 6.543787635211622,
+    "speed": 0.14431821954546137,
+    "gps_TimeStamp": 1714431000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20904360703268,
+        28.613835926809863
+      ]
+    },
+    "accuracy": 5.568375162671573,
+    "speed": 0.04535318243199432,
+    "gps_TimeStamp": 1714431600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20890851737491,
+        28.613946914786574
+      ]
+    },
+    "accuracy": 6.7353374382368125,
+    "speed": 0.24622986535307428,
+    "gps_TimeStamp": 1714432200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20895373458892,
+        28.61383820611794
+      ]
+    },
+    "accuracy": 7.103059009059759,
+    "speed": 0.35066480810174466,
+    "gps_TimeStamp": 1714432800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20896608467376,
+        28.613941325288977
+      ]
+    },
+    "accuracy": 10.335861084218383,
+    "speed": 0.12481563951639069,
+    "gps_TimeStamp": 1714433400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20909795558107,
+        28.61395722918041
+      ]
+    },
+    "accuracy": 5.745850847740285,
+    "speed": 0.3397347978382846,
+    "gps_TimeStamp": 1714434000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20896884119125,
+        28.613874074115383
+      ]
+    },
+    "accuracy": 8.04656861272764,
+    "speed": 0.10851985623323696,
+    "gps_TimeStamp": 1714434600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908205949755,
+        28.61384150430791
+      ]
+    },
+    "accuracy": 11.505546697226583,
+    "speed": 0.25109817982575033,
+    "gps_TimeStamp": 1714435200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20906738824971,
+        28.61398699218306
+      ]
+    },
+    "accuracy": 7.063317909103214,
+    "speed": 0.39354774522886854,
+    "gps_TimeStamp": 1714435800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901030930287,
+        28.613924214475794
+      ]
+    },
+    "accuracy": 13.26518942567629,
+    "speed": 0.018075371462106804,
+    "gps_TimeStamp": 1714436400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2090176584941,
+        28.613811212335474
+      ]
+    },
+    "accuracy": 7.433905437533802,
+    "speed": 0.07806495416566744,
+    "gps_TimeStamp": 1714437000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901585836748,
+        28.613885030318837
+      ]
+    },
+    "accuracy": 9.869680552472087,
+    "speed": 0.2683710780641872,
+    "gps_TimeStamp": 1714437600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20905526483531,
+        28.613846153465524
+      ]
+    },
+    "accuracy": 9.015373368624347,
+    "speed": 0.341777650969092,
+    "gps_TimeStamp": 1714438200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20900377721553,
+        28.613957003793498
+      ]
+    },
+    "accuracy": 12.223748851895849,
+    "speed": 0.3497014517230186,
+    "gps_TimeStamp": 1714438800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20898230587571,
+        28.61386779736035
+      ]
+    },
+    "accuracy": 7.630244150052103,
+    "speed": 0.24561207785813566,
+    "gps_TimeStamp": 1714439400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20890110452558,
+        28.613992095976002
+      ]
+    },
+    "accuracy": 14.664360727829031,
+    "speed": 0.15971642673924213,
+    "gps_TimeStamp": 1714440000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908207187875,
+        28.613841106029685
+      ]
+    },
+    "accuracy": 7.612064085721986,
+    "speed": 0.042053372087267615,
+    "gps_TimeStamp": 1714440600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908216284336,
+        28.613823019355117
+      ]
+    },
+    "accuracy": 13.485908191793568,
+    "speed": 0.33218631218713013,
+    "gps_TimeStamp": 1714441200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2090774583614,
+        28.61382494756964
+      ]
+    },
+    "accuracy": 6.669176041627195,
+    "speed": 0.4951584510549599,
+    "gps_TimeStamp": 1714441800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20909241485668,
+        28.61385020541101
+      ]
+    },
+    "accuracy": 6.002899545929586,
+    "speed": 0.48501428691248194,
+    "gps_TimeStamp": 1714442400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892107364637,
+        28.613910327764547
+      ]
+    },
+    "accuracy": 13.366584060873878,
+    "speed": 0.4336862250515788,
+    "gps_TimeStamp": 1714443000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20902599967823,
+        28.613961977164134
+      ]
+    },
+    "accuracy": 14.454882311961013,
+    "speed": 0.2749068847524306,
+    "gps_TimeStamp": 1714443600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20907138369007,
+        28.613945481833042
+      ]
+    },
+    "accuracy": 13.689462716890683,
+    "speed": 0.46889522573120224,
+    "gps_TimeStamp": 1714444200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20903602925223,
+        28.61395674843607
+      ]
+    },
+    "accuracy": 9.721695821976418,
+    "speed": 0.16895398488377206,
+    "gps_TimeStamp": 1714444800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2090343793314,
+        28.613928522493513
+      ]
+    },
+    "accuracy": 7.228148260744987,
+    "speed": 0.0461854056509271,
+    "gps_TimeStamp": 1714445400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.209,
+        28.6139
+      ]
+    },
+    "accuracy": 25.076891464383703,
+    "speed": 58.31368621716649,
+    "gps_TimeStamp": 1714446000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.23933333333333,
+        28.600833333333334
+      ]
+    },
+    "accuracy": 22.047248127030574,
+    "speed": 53.38801417277316,
+    "gps_TimeStamp": 1714446600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.26966666666667,
+        28.587766666666667
+      ]
+    },
+    "accuracy": 29.97831664419886,
+    "speed": 56.72918947868813,
+    "gps_TimeStamp": 1714447200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.30000000000001,
+        28.5747
+      ]
+    },
+    "accuracy": 12.575012581532551,
+    "speed": 59.19844161737802,
+    "gps_TimeStamp": 1714447800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.33033333333334,
+        28.561633333333333
+      ]
+    },
+    "accuracy": 10.28587441124833,
+    "speed": 46.7055349693853,
+    "gps_TimeStamp": 1714448400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.36066666666667,
+        28.548566666666666
+      ]
+    },
+    "accuracy": 21.364153527822875,
+    "speed": 38.393537672996544,
+    "gps_TimeStamp": 1714449000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39095011682167,
+        28.53548241523858
+      ]
+    },
+    "accuracy": 5.853355178676228,
+    "speed": 0.2687640848507872,
+    "gps_TimeStamp": 1714449600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909785595491,
+        28.53546144340047
+      ]
+    },
+    "accuracy": 10.333894666213741,
+    "speed": 0.2658467010153477,
+    "gps_TimeStamp": 1714450200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39104319755755,
+        28.535493592340426
+      ]
+    },
+    "accuracy": 9.447192529581715,
+    "speed": 0.08443806955836251,
+    "gps_TimeStamp": 1714450800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39099523167744,
+        28.535471172138728
+      ]
+    },
+    "accuracy": 5.024115129903657,
+    "speed": 0.09341571776284972,
+    "gps_TimeStamp": 1714451400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106539147171,
+        28.535595851222922
+      ]
+    },
+    "accuracy": 7.766929803452642,
+    "speed": 0.10345226015287308,
+    "gps_TimeStamp": 1714452000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106156293128,
+        28.535572167934525
+      ]
+    },
+    "accuracy": 5.1413974481130555,
+    "speed": 0.2068460246029362,
+    "gps_TimeStamp": 1714452600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39105825384559,
+        28.535403944190474
+      ]
+    },
+    "accuracy": 10.767615127864072,
+    "speed": 0.18650947727099684,
+    "gps_TimeStamp": 1714453200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909279271176,
+        28.535446538712645
+      ]
+    },
+    "accuracy": 11.49784423589173,
+    "speed": 0.14758504027859448,
+    "gps_TimeStamp": 1714453800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39091357204886,
+        28.53549906524111
+      ]
+    },
+    "accuracy": 11.296200697952514,
+    "speed": 0.06306812703973114,
+    "gps_TimeStamp": 1714454400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39095145487026,
+        28.53549535600426
+      ]
+    },
+    "accuracy": 6.116222998200861,
+    "speed": 0.04038508934807109,
+    "gps_TimeStamp": 1714455000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3910855868696,
+        28.535471559280243
+      ]
+    },
+    "accuracy": 9.462754404468532,
+    "speed": 0.27923584921856576,
+    "gps_TimeStamp": 1714455600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094004627059,
+        28.535511230556317
+      ]
+    },
+    "accuracy": 11.16345285385181,
+    "speed": 0.2968901993609003,
+    "gps_TimeStamp": 1714456200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39091876328341,
+        28.535437329517002
+      ]
+    },
+    "accuracy": 8.465500677074035,
+    "speed": 0.05869591278740975,
+    "gps_TimeStamp": 1714456800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39107090237373,
+        28.535502070984403
+      ]
+    },
+    "accuracy": 9.528475578462082,
+    "speed": 0.2331948690232502,
+    "gps_TimeStamp": 1714457400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39103245363809,
+        28.535536055668715
+      ]
+    },
+    "accuracy": 9.172847043826376,
+    "speed": 0.1879548664701475,
+    "gps_TimeStamp": 1714458000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39107342926562,
+        28.53548785034553
+      ]
+    },
+    "accuracy": 9.959608017873173,
+    "speed": 0.18591272608839668,
+    "gps_TimeStamp": 1714458600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909925926301,
+        28.53551089740235
+      ]
+    },
+    "accuracy": 8.983663494035632,
+    "speed": 0.2072533010882399,
+    "gps_TimeStamp": 1714459200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094309222341,
+        28.5354485125333
+      ]
+    },
+    "accuracy": 10.249872667513454,
+    "speed": 0.1749298810276617,
+    "gps_TimeStamp": 1714459800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39105150975617,
+        28.535431942022214
+      ]
+    },
+    "accuracy": 5.56005382342721,
+    "speed": 0.24879659572218255,
+    "gps_TimeStamp": 1714460400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39098184976513,
+        28.53545768130198
+      ]
+    },
+    "accuracy": 5.839960880709423,
+    "speed": 0.0051703012894352305,
+    "gps_TimeStamp": 1714461000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39090036358107,
+        28.535551704849563
+      ]
+    },
+    "accuracy": 10.699551163387083,
+    "speed": 0.27198757923074185,
+    "gps_TimeStamp": 1714461600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39108939106369,
+        28.5354259443724
+      ]
+    },
+    "accuracy": 8.698735784830793,
+    "speed": 0.15762805147700376,
+    "gps_TimeStamp": 1714462200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106570086251,
+        28.535481119222098
+      ]
+    },
+    "accuracy": 6.9767601169561875,
+    "speed": 0.1469840074989349,
+    "gps_TimeStamp": 1714462800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092035286076,
+        28.53547159421666
+      ]
+    },
+    "accuracy": 6.2525604486336075,
+    "speed": 0.020886201125351642,
+    "gps_TimeStamp": 1714463400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39095307700103,
+        28.535583295045132
+      ]
+    },
+    "accuracy": 11.751367022357142,
+    "speed": 0.1627754229447039,
+    "gps_TimeStamp": 1714464000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39099428199246,
+        28.53543886881855
+      ]
+    },
+    "accuracy": 8.746987723219371,
+    "speed": 0.12934183698730314,
+    "gps_TimeStamp": 1714464600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39093122443394,
+        28.535539051678633
+      ]
+    },
+    "accuracy": 10.242159865416053,
+    "speed": 0.2361329559065477,
+    "gps_TimeStamp": 1714465200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909519005912,
+        28.535497957235865
+      ]
+    },
+    "accuracy": 5.798223081616403,
+    "speed": 0.2710467532238444,
+    "gps_TimeStamp": 1714465800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39095522627609,
+        28.535403528103615
+      ]
+    },
+    "accuracy": 5.277111138946551,
+    "speed": 0.1732549288067197,
+    "gps_TimeStamp": 1714466400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092028763442,
+        28.53540967452084
+      ]
+    },
+    "accuracy": 6.983355447392594,
+    "speed": 0.1782303797160224,
+    "gps_TimeStamp": 1714467000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102902514897,
+        28.535421027654255
+      ]
+    },
+    "accuracy": 5.913136634818376,
+    "speed": 0.1953292685092959,
+    "gps_TimeStamp": 1714467600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39098021804611,
+        28.535450356566763
+      ]
+    },
+    "accuracy": 10.549768843212096,
+    "speed": 0.019358112102502933,
+    "gps_TimeStamp": 1714468200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39099826186576,
+        28.535440258968876
+      ]
+    },
+    "accuracy": 8.308297224622693,
+    "speed": 0.25597959817720356,
+    "gps_TimeStamp": 1714468800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39090021429267,
+        28.535510017830084
+      ]
+    },
+    "accuracy": 10.21995375732536,
+    "speed": 0.05517750090361222,
+    "gps_TimeStamp": 1714469400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094168047531,
+        28.535591108479125
+      ]
+    },
+    "accuracy": 5.5394218557633055,
+    "speed": 0.03552456741654296,
+    "gps_TimeStamp": 1714470000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101807704417,
+        28.5355279381965
+      ]
+    },
+    "accuracy": 8.661663305019795,
+    "speed": 0.1053507698480891,
+    "gps_TimeStamp": 1714470600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101540398755,
+        28.5355447236588
+      ]
+    },
+    "accuracy": 6.976380670878158,
+    "speed": 0.2668932848240274,
+    "gps_TimeStamp": 1714471200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39100698017873,
+        28.535549011317126
+      ]
+    },
+    "accuracy": 8.236375986554501,
+    "speed": 0.15066069927912942,
+    "gps_TimeStamp": 1714471800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094076370965,
+        28.535496811127814
+      ]
+    },
+    "accuracy": 7.260218984115704,
+    "speed": 0.18981279018280647,
+    "gps_TimeStamp": 1714472400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39107862072352,
+        28.535590219159047
+      ]
+    },
+    "accuracy": 11.579552318501252,
+    "speed": 0.15103532636080685,
+    "gps_TimeStamp": 1714473000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102131978068,
+        28.535523531761026
+      ]
+    },
+    "accuracy": 8.117683901854102,
+    "speed": 0.00866479702006635,
+    "gps_TimeStamp": 1714473600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106435340928,
+        28.53554875373916
+      ]
+    },
+    "accuracy": 8.682553613981796,
+    "speed": 0.2663520856256775,
+    "gps_TimeStamp": 1714474200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101389977986,
+        28.535491010961607
+      ]
+    },
+    "accuracy": 6.81266952327848,
+    "speed": 0.2922755198478262,
+    "gps_TimeStamp": 1714474800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39105378485824,
+        28.535477856601972
+      ]
+    },
+    "accuracy": 10.566728926589212,
+    "speed": 0.2515533309323034,
+    "gps_TimeStamp": 1714475400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39108263756019,
+        28.535440089105986
+      ]
+    },
+    "accuracy": 8.431256997676378,
+    "speed": 0.2761592670675525,
+    "gps_TimeStamp": 1714476000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101732217708,
+        28.535598706292475
+      ]
+    },
+    "accuracy": 10.526492394246242,
+    "speed": 0.0071204948998699,
+    "gps_TimeStamp": 1714476600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109571673625,
+        28.535417767576597
+      ]
+    },
+    "accuracy": 7.012953818300796,
+    "speed": 0.1502005760078785,
+    "gps_TimeStamp": 1714477200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39098022641949,
+        28.535460812259412
+      ]
+    },
+    "accuracy": 10.02309331577252,
+    "speed": 0.20732581197300823,
+    "gps_TimeStamp": 1714477800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39100922865173,
+        28.535414347266872
+      ]
+    },
+    "accuracy": 5.514636169900075,
+    "speed": 0.23432454201092803,
+    "gps_TimeStamp": 1714478400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39097877704106,
+        28.53540157723123
+      ]
+    },
+    "accuracy": 5.8090523806930054,
+    "speed": 0.20149915520189712,
+    "gps_TimeStamp": 1714479000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39093046946832,
+        28.535504693574193
+      ]
+    },
+    "accuracy": 7.706102876152588,
+    "speed": 0.17372926880469383,
+    "gps_TimeStamp": 1714479600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101198835495,
+        28.53554025960809
+      ]
+    },
+    "accuracy": 7.619075433967602,
+    "speed": 0.1258256884014338,
+    "gps_TimeStamp": 1714480200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39108248255691,
+        28.535584989450218
+      ]
+    },
+    "accuracy": 11.27673140964798,
+    "speed": 0.22443014559442886,
+    "gps_TimeStamp": 1714480800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39103267326514,
+        28.535489281233524
+      ]
+    },
+    "accuracy": 9.319556260297132,
+    "speed": 0.18950606706573422,
+    "gps_TimeStamp": 1714481400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894385654456,
+        28.613829920888307
+      ]
+    },
+    "accuracy": 13.114758492519561,
+    "speed": 0.3118623801737652,
+    "gps_TimeStamp": 1714503600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892751269885,
+        28.613977667269364
+      ]
+    },
+    "accuracy": 6.937334339570601,
+    "speed": 0.22566483869566611,
+    "gps_TimeStamp": 1714504200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20895871317242,
+        28.61397375271954
+      ]
+    },
+    "accuracy": 11.655608842438163,
+    "speed": 0.3747060424835967,
+    "gps_TimeStamp": 1714504800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20904026798702,
+        28.613976962605314
+      ]
+    },
+    "accuracy": 12.770929000164683,
+    "speed": 0.032545836158420216,
+    "gps_TimeStamp": 1714505400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894857166769,
+        28.613942264170344
+      ]
+    },
+    "accuracy": 11.672907299956039,
+    "speed": 0.2638523935163308,
+    "gps_TimeStamp": 1714506000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20905144906888,
+        28.613929136928842
+      ]
+    },
+    "accuracy": 8.350004531735689,
+    "speed": 0.4283301227864995,
+    "gps_TimeStamp": 1714506600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20895049637309,
+        28.61382188019511
+      ]
+    },
+    "accuracy": 10.332371601796172,
+    "speed": 0.09891330501719875,
+    "gps_TimeStamp": 1714507200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089993751557,
+        28.613914311721196
+      ]
+    },
+    "accuracy": 11.748543560054443,
+    "speed": 0.038281113349828755,
+    "gps_TimeStamp": 1714507800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908691714894,
+        28.61391361137853
+      ]
+    },
+    "accuracy": 8.50036367465606,
+    "speed": 0.33727150000493167,
+    "gps_TimeStamp": 1714508400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20906102188081,
+        28.613945184888276
+      ]
+    },
+    "accuracy": 6.696853664288476,
+    "speed": 0.3196228152182674,
+    "gps_TimeStamp": 1714509000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20909029483741,
+        28.613903628370068
+      ]
+    },
+    "accuracy": 5.28761365715191,
+    "speed": 0.4702817238947184,
+    "gps_TimeStamp": 1714509600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2090509668251,
+        28.613805569750912
+      ]
+    },
+    "accuracy": 14.102372591264102,
+    "speed": 0.00022865890159406987,
+    "gps_TimeStamp": 1714510200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20905131409103,
+        28.613975704064615
+      ]
+    },
+    "accuracy": 11.441311148129007,
+    "speed": 0.42717799825678593,
+    "gps_TimeStamp": 1714510800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908994326756,
+        28.613967734171194
+      ]
+    },
+    "accuracy": 12.083182413220328,
+    "speed": 0.011537733961378693,
+    "gps_TimeStamp": 1714511400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20890650012747,
+        28.613835614663444
+      ]
+    },
+    "accuracy": 8.03031960878359,
+    "speed": 0.4474612851249911,
+    "gps_TimeStamp": 1714512000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20907453156488,
+        28.61394238523441
+      ]
+    },
+    "accuracy": 9.082609941773738,
+    "speed": 0.23138250074840694,
+    "gps_TimeStamp": 1714512600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20901448003725,
+        28.613968729682167
+      ]
+    },
+    "accuracy": 12.407062147869858,
+    "speed": 0.4419634300724685,
+    "gps_TimeStamp": 1714513200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20896292843207,
+        28.613875748949017
+      ]
+    },
+    "accuracy": 9.360771260669559,
+    "speed": 0.28030950074238065,
+    "gps_TimeStamp": 1714513800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20898501825356,
+        28.613914431847373
+      ]
+    },
+    "accuracy": 9.726562079156308,
+    "speed": 0.21138225582308062,
+    "gps_TimeStamp": 1714514400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089998809581,
+        28.613979196680567
+      ]
+    },
+    "accuracy": 14.973278303320964,
+    "speed": 0.4773177067407371,
+    "gps_TimeStamp": 1714515000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893758067535,
+        28.613835592656603
+      ]
+    },
+    "accuracy": 8.371461740081322,
+    "speed": 0.0028197581309705733,
+    "gps_TimeStamp": 1714515600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894324146074,
+        28.613924227359984
+      ]
+    },
+    "accuracy": 7.037102359282558,
+    "speed": 0.3011960026277895,
+    "gps_TimeStamp": 1714516200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20899027215201,
+        28.61394055512806
+      ]
+    },
+    "accuracy": 7.897053550827785,
+    "speed": 0.16933299880091662,
+    "gps_TimeStamp": 1714516800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20890865892413,
+        28.613975413949586
+      ]
+    },
+    "accuracy": 11.866829541347286,
+    "speed": 0.2347802579786752,
+    "gps_TimeStamp": 1714517400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2090156071503,
+        28.613963673889494
+      ]
+    },
+    "accuracy": 8.215036578086336,
+    "speed": 0.02593517872184148,
+    "gps_TimeStamp": 1714518000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20890335710708,
+        28.613922895628367
+      ]
+    },
+    "accuracy": 13.55687669779134,
+    "speed": 0.32060390163371366,
+    "gps_TimeStamp": 1714518600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20898300568236,
+        28.613865346939708
+      ]
+    },
+    "accuracy": 8.885049054728059,
+    "speed": 0.2304196609782317,
+    "gps_TimeStamp": 1714519200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20898419195237,
+        28.613955415988812
+      ]
+    },
+    "accuracy": 11.15323925521228,
+    "speed": 0.023583336668618782,
+    "gps_TimeStamp": 1714519800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089995778489,
+        28.61395133011863
+      ]
+    },
+    "accuracy": 13.014810497506186,
+    "speed": 0.16223499171889272,
+    "gps_TimeStamp": 1714520400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089170641043,
+        28.613859370735558
+      ]
+    },
+    "accuracy": 9.516445007166325,
+    "speed": 0.3561899748300984,
+    "gps_TimeStamp": 1714521000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20897130024746,
+        28.613991189266557
+      ]
+    },
+    "accuracy": 10.95147897315049,
+    "speed": 0.3292905917240036,
+    "gps_TimeStamp": 1714521600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20899263995317,
+        28.613984702884792
+      ]
+    },
+    "accuracy": 8.765840571727649,
+    "speed": 0.4022745918045581,
+    "gps_TimeStamp": 1714522200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893058994945,
+        28.613955060797224
+      ]
+    },
+    "accuracy": 13.019876934233077,
+    "speed": 0.15368981457611125,
+    "gps_TimeStamp": 1714522800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.2089486502952,
+        28.613958864868213
+      ]
+    },
+    "accuracy": 9.613606380639935,
+    "speed": 0.026274533577335557,
+    "gps_TimeStamp": 1714523400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20898968533109,
+        28.613955041931035
+      ]
+    },
+    "accuracy": 6.81677489291344,
+    "speed": 0.13052505397563968,
+    "gps_TimeStamp": 1714524000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20891133679181,
+        28.613992077195142
+      ]
+    },
+    "accuracy": 7.8344639225736366,
+    "speed": 0.43073057849401053,
+    "gps_TimeStamp": 1714524600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892239095161,
+        28.61393813480009
+      ]
+    },
+    "accuracy": 11.546754471869061,
+    "speed": 0.49444692887860736,
+    "gps_TimeStamp": 1714525200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20894291365644,
+        28.613973148464208
+      ]
+    },
+    "accuracy": 10.693004302982693,
+    "speed": 0.20218571617679015,
+    "gps_TimeStamp": 1714525800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20906888287823,
+        28.61399513668054
+      ]
+    },
+    "accuracy": 13.637633128523754,
+    "speed": 0.2585405993157446,
+    "gps_TimeStamp": 1714526400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20907778248949,
+        28.613921873904825
+      ]
+    },
+    "accuracy": 14.7323224873359,
+    "speed": 0.48930277057925936,
+    "gps_TimeStamp": 1714527000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20892145774687,
+        28.613982931724173
+      ]
+    },
+    "accuracy": 13.763820922169769,
+    "speed": 0.014372455287015806,
+    "gps_TimeStamp": 1714527600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20893424538069,
+        28.61390482134815
+      ]
+    },
+    "accuracy": 13.381231786525058,
+    "speed": 0.40172876877808517,
+    "gps_TimeStamp": 1714528200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20895955934047,
+        28.61385791778803
+      ]
+    },
+    "accuracy": 7.998129195543998,
+    "speed": 0.08353930778960522,
+    "gps_TimeStamp": 1714528800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20899855776254,
+        28.613819098908046
+      ]
+    },
+    "accuracy": 8.792348772456311,
+    "speed": 0.4186528292868702,
+    "gps_TimeStamp": 1714529400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20908952079215,
+        28.613898498171977
+      ]
+    },
+    "accuracy": 10.650975355719476,
+    "speed": 0.1713740620375242,
+    "gps_TimeStamp": 1714530000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20890373689222,
+        28.61384209194194
+      ]
+    },
+    "accuracy": 5.393436642834123,
+    "speed": 0.459756167662632,
+    "gps_TimeStamp": 1714530600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20900919819451,
+        28.61381301486458
+      ]
+    },
+    "accuracy": 8.785010468058523,
+    "speed": 0.012676807621165187,
+    "gps_TimeStamp": 1714531200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.20903780896215,
+        28.613846006158003
+      ]
+    },
+    "accuracy": 13.9202967759306,
+    "speed": 0.13833299163779006,
+    "gps_TimeStamp": 1714531800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.209,
+        28.6139
+      ]
+    },
+    "accuracy": 29.900857280097505,
+    "speed": 50.66211929868313,
+    "gps_TimeStamp": 1714532400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.23933333333333,
+        28.600833333333334
+      ]
+    },
+    "accuracy": 18.303848341872225,
+    "speed": 53.64262872153472,
+    "gps_TimeStamp": 1714533000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.26966666666667,
+        28.587766666666667
+      ]
+    },
+    "accuracy": 11.834362059048695,
+    "speed": 35.39420166259615,
+    "gps_TimeStamp": 1714533600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.30000000000001,
+        28.5747
+      ]
+    },
+    "accuracy": 10.96682321040661,
+    "speed": 38.146580323243626,
+    "gps_TimeStamp": 1714534200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.33033333333334,
+        28.561633333333333
+      ]
+    },
+    "accuracy": 29.14021133464429,
+    "speed": 38.83740574415052,
+    "gps_TimeStamp": 1714534800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.36066666666667,
+        28.548566666666666
+      ]
+    },
+    "accuracy": 13.652165410860365,
+    "speed": 43.895248424852575,
+    "gps_TimeStamp": 1714535400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39100096883132,
+        28.53555099346632
+      ]
+    },
+    "accuracy": 9.601215376449218,
+    "speed": 0.13200585656635586,
+    "gps_TimeStamp": 1714536000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39107846310367,
+        28.535482975862177
+      ]
+    },
+    "accuracy": 5.484300221552006,
+    "speed": 0.24580057823158197,
+    "gps_TimeStamp": 1714536600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39105418916007,
+        28.535428276673557
+      ]
+    },
+    "accuracy": 8.706343276353978,
+    "speed": 0.2227650237418531,
+    "gps_TimeStamp": 1714537200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39100277595062,
+        28.535482801703207
+      ]
+    },
+    "accuracy": 9.130055040564965,
+    "speed": 0.15578904111408012,
+    "gps_TimeStamp": 1714537800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39090890258842,
+        28.535439098395862
+      ]
+    },
+    "accuracy": 6.209181175111967,
+    "speed": 0.02466094976764598,
+    "gps_TimeStamp": 1714538400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39090935733518,
+        28.535501141412848
+      ]
+    },
+    "accuracy": 6.0422201006647125,
+    "speed": 0.07530955167097715,
+    "gps_TimeStamp": 1714539000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39091272230586,
+        28.53552441684596
+      ]
+    },
+    "accuracy": 6.846876037619472,
+    "speed": 0.04376614269238888,
+    "gps_TimeStamp": 1714539600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109984610806,
+        28.535460941190035
+      ]
+    },
+    "accuracy": 11.14190953407817,
+    "speed": 0.013152821970935147,
+    "gps_TimeStamp": 1714540200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39103281195659,
+        28.53540182457822
+      ]
+    },
+    "accuracy": 8.841143935477337,
+    "speed": 0.2781536473310169,
+    "gps_TimeStamp": 1714540800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106342902504,
+        28.5354478329374
+      ]
+    },
+    "accuracy": 5.733619986758245,
+    "speed": 0.007326864635993635,
+    "gps_TimeStamp": 1714541400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39104584675843,
+        28.535495093201913
+      ]
+    },
+    "accuracy": 9.778364868194547,
+    "speed": 0.11874455175855528,
+    "gps_TimeStamp": 1714542000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39104906806166,
+        28.535563186401145
+      ]
+    },
+    "accuracy": 8.570036173839057,
+    "speed": 0.22013583936414496,
+    "gps_TimeStamp": 1714542600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101784136342,
+        28.535523966474017
+      ]
+    },
+    "accuracy": 5.622841967279817,
+    "speed": 0.2934002869149871,
+    "gps_TimeStamp": 1714543200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092688035045,
+        28.53555182567397
+      ]
+    },
+    "accuracy": 8.05320036197514,
+    "speed": 0.025741802407326254,
+    "gps_TimeStamp": 1714543800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39108108877647,
+        28.53556366751644
+      ]
+    },
+    "accuracy": 10.22334720472618,
+    "speed": 0.140669181537131,
+    "gps_TimeStamp": 1714544400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109267078439,
+        28.535527890459193
+      ]
+    },
+    "accuracy": 5.850185387517379,
+    "speed": 0.29689510151472054,
+    "gps_TimeStamp": 1714545000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39103310431533,
+        28.535588722688566
+      ]
+    },
+    "accuracy": 10.367739846087122,
+    "speed": 0.17589468719871093,
+    "gps_TimeStamp": 1714545600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101288635256,
+        28.53556078686653
+      ]
+    },
+    "accuracy": 7.261543771808485,
+    "speed": 0.14436067938469913,
+    "gps_TimeStamp": 1714546200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39093921381172,
+        28.535444642945283
+      ]
+    },
+    "accuracy": 6.248663453384726,
+    "speed": 0.21638659298698504,
+    "gps_TimeStamp": 1714546800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094741179984,
+        28.535423040617456
+      ]
+    },
+    "accuracy": 5.127845567757686,
+    "speed": 0.17373196510862887,
+    "gps_TimeStamp": 1714547400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909841823737,
+        28.53543365111582
+      ]
+    },
+    "accuracy": 8.100277449730182,
+    "speed": 0.29166558967261963,
+    "gps_TimeStamp": 1714548000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909913822823,
+        28.53554454020445
+      ]
+    },
+    "accuracy": 5.794157139218819,
+    "speed": 0.1303285728790111,
+    "gps_TimeStamp": 1714548600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102249035665,
+        28.53544201338021
+      ]
+    },
+    "accuracy": 11.032841950394715,
+    "speed": 0.2716015323412799,
+    "gps_TimeStamp": 1714549200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094757398404,
+        28.535581789036772
+      ]
+    },
+    "accuracy": 7.703329308975793,
+    "speed": 0.021639901257520088,
+    "gps_TimeStamp": 1714549800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39090519835696,
+        28.535581834945102
+      ]
+    },
+    "accuracy": 7.5349759665661935,
+    "speed": 0.2900480663027691,
+    "gps_TimeStamp": 1714550400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909275582405,
+        28.535582270913416
+      ]
+    },
+    "accuracy": 9.768716718230475,
+    "speed": 0.00877651824589114,
+    "gps_TimeStamp": 1714551000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39105750575001,
+        28.535594169270475
+      ]
+    },
+    "accuracy": 8.187105126604862,
+    "speed": 0.025750987923587463,
+    "gps_TimeStamp": 1714551600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39107941988432,
+        28.53558726477891
+      ]
+    },
+    "accuracy": 5.973510953808839,
+    "speed": 0.08986809985441838,
+    "gps_TimeStamp": 1714552200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3910036452172,
+        28.53554671882559
+      ]
+    },
+    "accuracy": 7.810742923322332,
+    "speed": 0.126813996527956,
+    "gps_TimeStamp": 1714552800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39091209917262,
+        28.53554955999084
+      ]
+    },
+    "accuracy": 8.228639964294597,
+    "speed": 0.09376978450389507,
+    "gps_TimeStamp": 1714553400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3910911718757,
+        28.535594574996274
+      ]
+    },
+    "accuracy": 5.121557219350713,
+    "speed": 0.09465363434392754,
+    "gps_TimeStamp": 1714554000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39103376315734,
+        28.535439658821048
+      ]
+    },
+    "accuracy": 6.415100710873024,
+    "speed": 0.2816145884186535,
+    "gps_TimeStamp": 1714554600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106528298959,
+        28.535408324360844
+      ]
+    },
+    "accuracy": 6.522792717984975,
+    "speed": 0.0038009520313275202,
+    "gps_TimeStamp": 1714555200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092106505079,
+        28.53551161629805
+      ]
+    },
+    "accuracy": 11.64727515941176,
+    "speed": 0.03999571839819729,
+    "gps_TimeStamp": 1714555800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102552161023,
+        28.535580483815096
+      ]
+    },
+    "accuracy": 7.729633903941005,
+    "speed": 0.28778174622398306,
+    "gps_TimeStamp": 1714556400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106656205963,
+        28.535406079689356
+      ]
+    },
+    "accuracy": 9.006853553660545,
+    "speed": 0.25534954429807666,
+    "gps_TimeStamp": 1714557000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3910415004744,
+        28.53553607245879
+      ]
+    },
+    "accuracy": 11.5827001692791,
+    "speed": 0.1411832637343663,
+    "gps_TimeStamp": 1714557600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39099678545571,
+        28.535440436545265
+      ]
+    },
+    "accuracy": 7.3649280855208925,
+    "speed": 0.26252136706842893,
+    "gps_TimeStamp": 1714558200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39096758465013,
+        28.535585303523355
+      ]
+    },
+    "accuracy": 8.541897405159757,
+    "speed": 0.1817551906426633,
+    "gps_TimeStamp": 1714558800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39106745339089,
+        28.535466373213563
+      ]
+    },
+    "accuracy": 10.343529799711858,
+    "speed": 0.23035775928079402,
+    "gps_TimeStamp": 1714559400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39105317635328,
+        28.535534302742654
+      ]
+    },
+    "accuracy": 5.230815775737487,
+    "speed": 0.2810421485734375,
+    "gps_TimeStamp": 1714560000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39095008029545,
+        28.535408885793736
+      ]
+    },
+    "accuracy": 5.4226097522051715,
+    "speed": 0.15606082234640664,
+    "gps_TimeStamp": 1714560600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909561149442,
+        28.535520633512586
+      ]
+    },
+    "accuracy": 5.45150589144246,
+    "speed": 0.06940814951108908,
+    "gps_TimeStamp": 1714561200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39096113554957,
+        28.535567054431386
+      ]
+    },
+    "accuracy": 8.630447204347263,
+    "speed": 0.22870768687528495,
+    "gps_TimeStamp": 1714561800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909306174823,
+        28.535581019252078
+      ]
+    },
+    "accuracy": 11.090936136297294,
+    "speed": 0.017522769416363236,
+    "gps_TimeStamp": 1714562400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.390957337303,
+        28.53541015811643
+      ]
+    },
+    "accuracy": 10.632721673579177,
+    "speed": 0.15437603043924097,
+    "gps_TimeStamp": 1714563000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39101162830416,
+        28.535582586267193
+      ]
+    },
+    "accuracy": 5.539088374855825,
+    "speed": 0.2258293476216885,
+    "gps_TimeStamp": 1714563600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39109187338234,
+        28.53549720255473
+      ]
+    },
+    "accuracy": 6.628068599688783,
+    "speed": 0.19485476730555518,
+    "gps_TimeStamp": 1714564200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39094013694259,
+        28.53547827848521
+      ]
+    },
+    "accuracy": 5.074779582277683,
+    "speed": 0.28946173751407994,
+    "gps_TimeStamp": 1714564800000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.3909266407705,
+        28.53551477365366
+      ]
+    },
+    "accuracy": 6.809113914010578,
+    "speed": 0.1643946357978627,
+    "gps_TimeStamp": 1714565400000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39102816379341,
+        28.535410209179716
+      ]
+    },
+    "accuracy": 5.975882281156621,
+    "speed": 0.06378616756573409,
+    "gps_TimeStamp": 1714566000000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39092171788569,
+        28.53552513235042
+      ]
+    },
+    "accuracy": 8.607258942278893,
+    "speed": 0.2560227094358691,
+    "gps_TimeStamp": 1714566600000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39097610951976,
+        28.53552902793443
+      ]
+    },
+    "accuracy": 10.304980899687587,
+    "speed": 0.06900094110387175,
+    "gps_TimeStamp": 1714567200000
+  },
+  {
+    "user_id": "user_999",
+    "vin": "VIN_DEMO_001",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.39093318434591,
+        28.535437191785572
+      ]
+    },
+    "accuracy": 11.440186047737317,
+    "speed": 0.23484211944104,
+    "gps_TimeStamp": 1714567800000
+  }
+]

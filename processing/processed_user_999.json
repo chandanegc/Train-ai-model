@@ -1,0 +1,10 @@
+{
+  "total_raw_records": 324,
+  "cleaned_records": 324,
+  "stay_points_detected": 6,
+  "clusters_found": 2,
+  "labels": {
+    "OTHER": 0,
+    "HOME": 1
+  }
+}
