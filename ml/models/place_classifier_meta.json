@@ -1,0 +1,27 @@
+{
+  "model_type": "RandomForestClassifier",
+  "feature_names": [
+    "center_lat",
+    "center_lng",
+    "visit_count",
+    "avg_duration",
+    "night_visit_count",
+    "day_visit_count",
+    "weekday_ratio",
+    "weekend_ratio",
+    "std_duration",
+    "hour_entropy",
+    "peak_hour",
+    "night_ratio"
+  ],
+  "label_names": [
+    "HOME",
+    "OFFICE",
+    "OTHER"
+  ],
+  "metrics": {
+    "accuracy": 1.0,
+    "cv_accuracy": 1.0
+  },
+  "trained_at": "2026-04-28T19:44:22.287452"
+}

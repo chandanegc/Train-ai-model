@@ -1,0 +1,25 @@
+{
+  "name": "gps-ingestion-api",
+  "version": "1.0.0",
+  "description": "GPS Mobility Intelligence System - Data Ingestion API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.6.3",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.4",
+    "joi": "^17.11.0",
+    "ngeohash": "^0.6.3",
+    "winston": "^3.11.0",
+    "compression": "^1.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

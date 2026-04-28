@@ -1,0 +1,45 @@
+{
+  "total_sequences": 10,
+  "total_transitions": 140,
+  "states": [
+    "HOME",
+    "OFFICE",
+    "OTHER"
+  ],
+  "transition_matrix": {
+    "OFFICE": {
+      "HOME": 0.7143,
+      "OTHER": 0.2857
+    },
+    "HOME": {
+      "OFFICE": 1.0
+    },
+    "OTHER": {
+      "OFFICE": 1.0
+    }
+  },
+  "time_aware_matrices": {
+    "morning": {
+      "OTHER": {
+        "OFFICE": 1.0
+      }
+    },
+    "afternoon": {
+      "OFFICE": {
+        "HOME": 0.6667,
+        "OTHER": 0.3333
+      }
+    },
+    "evening": {
+      "OFFICE": {
+        "HOME": 1.0
+      }
+    },
+    "night": {
+      "HOME": {
+        "OFFICE": 1.0
+      }
+    }
+  },
+  "trained_at": "2026-04-28T19:46:42.641037"
+}
